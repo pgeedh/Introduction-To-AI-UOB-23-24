@@ -36,3 +36,7 @@ This repository is for learning and reference. Do not copy any of it into assess
 ## Tags
 
 `university-of-bristol` `bristol` `artificial-intelligence` `intro-to-ai` `introduction-to-ai` `machine-learning` `python` `jupyter-notebook` `coursework`
+
+## Licence
+
+[MIT](LICENSE). The University of Bristol name and logo belong to the university and are not covered by this licence.
