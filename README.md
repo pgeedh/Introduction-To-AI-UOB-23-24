@@ -1,5 +1,7 @@
 <div align="center">
 
+<a href="https://www.bristol.ac.uk/"><img src="assets/logo-bristol.svg" width="260" alt="University of Bristol"/></a>
+
 <img src="assets/banner.svg" width="100%" alt="Intro to AI, University of Bristol, 2023-2024"/>
 
 # Intro to AI, University of Bristol (2023-2024)
