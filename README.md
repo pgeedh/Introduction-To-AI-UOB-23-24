@@ -29,9 +29,9 @@ I'm **Pruthvi Geedh**, a robotics and physical AI engineer in London. I studied 
 [![X](https://img.shields.io/badge/X-0A0A0A?style=for-the-badge&logo=x&logoColor=white)](https://x.com/pgeedh99)
 [![Newsletter](https://img.shields.io/badge/Newsletter-0A0A0A?style=for-the-badge&logo=substack&logoColor=white)](https://pruthvigeedh.substack.com)
 
-## Note
+## Academic integrity
 
-This is a personal student repository. It is not official University of Bristol material and is not endorsed by the university. If you are taking the unit, follow the university's academic integrity rules and do not submit work from here as your own.
+This repository is for learning and reference. Do not copy any of it into assessed work or submit it as your own. If you use an idea from it, cite it, and follow your university's rules on plagiarism, collusion and the use of AI tools. It is not official University of Bristol material.
 
 ## Tags
 
