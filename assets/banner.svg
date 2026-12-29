@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Intro to AI, University of Bristol, 2023-2024">
+  <rect width="1200" height="320" rx="16" fill="#0b1020"/>
+  <g stroke="#2b4a7a" stroke-width="2">
+    <path d="M850 80L960 60M850 80L960 130M850 80L960 200M850 160L960 60M850 160L960 130M850 160L960 200M850 160L960 270M850 240L960 130M850 240L960 200M850 240L960 270M960 60L1080 120M960 130L1080 120M960 200L1080 120M960 270L1080 120M960 60L1080 210M960 130L1080 210M960 200L1080 210M960 270L1080 210"/>
+  </g>
+  <g fill="#0072f5">
+    <circle cx="850" cy="80" r="13"/><circle cx="850" cy="160" r="13"/><circle cx="850" cy="240" r="13"/>
+    <circle cx="960" cy="60" r="13"/><circle cx="960" cy="130" r="13"/><circle cx="960" cy="200" r="13"/><circle cx="960" cy="270" r="13"/>
+  </g>
+  <g fill="#6ee7ff"><circle cx="1080" cy="120" r="16"/><circle cx="1080" cy="210" r="16"/></g>
+  <g font-family="Helvetica, Arial, sans-serif">
+    <text x="70" y="140" font-size="76" font-weight="700" fill="#ffffff">Intro to AI</text>
+    <text x="70" y="200" font-size="38" fill="#c7d2fe">University of Bristol</text>
+    <text x="70" y="250" font-size="28" fill="#6ee7ff">2023-2024</text>
+  </g>
+</svg>
